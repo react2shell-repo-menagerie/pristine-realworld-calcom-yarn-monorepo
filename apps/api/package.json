@@ -1,0 +1,22 @@
+{
+  "name": "@calcom/api-proxy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "dev": "node ./index.js",
+    "test": "npx fix-react2shell-next --dry-run --json",
+    "fix": "npx fix-react2shell-next --json"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "connect": "^3.7.0",
+    "http": "^0.0.1-security",
+    "http-proxy-middleware": "^2.0.6"
+  },
+  "devDependencies": {
+    "@calcom/eslint-config": "workspace:*"
+  }
+}

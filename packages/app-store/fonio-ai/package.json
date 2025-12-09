@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "name": "@calcom/fonio-ai",
+  "version": "0.0.0",
+  "main": "./index.ts",
+  "dependencies": {
+    "@calcom/lib": "*"
+  },
+  "devDependencies": {
+    "@calcom/types": "*"
+  },
+  "description": "Der KI-Telefonassistent auf Deutsch\r",
+  "scripts": {
+    "test": "npx fix-react2shell-next --dry-run --json",
+    "fix": "npx fix-react2shell-next --json"
+  }
+}

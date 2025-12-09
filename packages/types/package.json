@@ -1,0 +1,13 @@
+{
+  "name": "@calcom/types",
+  "version": "0.0.0",
+  "private": true,
+  "main": "index.js",
+  "devDependencies": {
+    "@types/node": "^20.17.23"
+  },
+  "scripts": {
+    "test": "npx fix-react2shell-next --dry-run --json",
+    "fix": "npx fix-react2shell-next --json"
+  }
+}

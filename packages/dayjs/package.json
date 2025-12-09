@@ -1,0 +1,14 @@
+{
+  "name": "@calcom/dayjs",
+  "description": "Cal.com's Day.js shared library",
+  "private": true,
+  "version": "1.0.0",
+  "main": "./index.ts",
+  "dependencies": {
+    "dayjs": "1.11.2"
+  },
+  "scripts": {
+    "test": "npx fix-react2shell-next --dry-run --json",
+    "fix": "npx fix-react2shell-next --json"
+  }
+}

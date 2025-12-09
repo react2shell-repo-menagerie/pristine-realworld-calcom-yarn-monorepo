@@ -1,0 +1,21 @@
+{
+  "name": "@calcom/platform-utils",
+  "version": "0.0.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "test": "npx fix-react2shell-next --dry-run --json",
+    "build": "tsc --build --force tsconfig.json",
+    "build:watch": "tsc --build --force ./tsconfig.json --watch",
+    "post-install": "yarn build",
+    "fix": "npx fix-react2shell-next --json"
+  },
+  "dependencies": {
+    "@calcom/platform-constants": "workspace:*",
+    "@calcom/platform-types": "workspace:*",
+    "@types/jest": "^29.5.10",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1"
+  }
+}
